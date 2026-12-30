@@ -1,6 +1,6 @@
-# node:24-slim (Debian) already ships everything run.sh needs: bash, GNU tar
+# node:26-slim (Debian) already ships everything run.sh needs: bash, GNU tar
 # (for --null/--files-from), gzip, findutils and coreutils.
-FROM node:24-slim
+FROM node:26-slim
 
 WORKDIR /usr/src/app
 
